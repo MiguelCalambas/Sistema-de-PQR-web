@@ -1,0 +1,53 @@
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
+
+th {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f9fafb;
+}
+
+.btn-editar {
+    background: green;
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn-eliminar {
+    background: red;
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn-editar,
+.btn-eliminar {
+    display: inline-block;
+    margin: 4px;
+}
+
+.volver {
+    display: block;
+    width: 220px;
+    margin: 20px auto;
+    text-align: center;
+    text-decoration: none;
+}
